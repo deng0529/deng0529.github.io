@@ -140,4 +140,24 @@
 
   </div>
 
+  <article class="card project" id="battery-thermal-management">
+    <h3 data-en="Battery Thermal Management Simulation Platform" data-zh="电池热管理仿真平台">Battery Thermal Management Simulation Platform</h3>
+    <p data-en="Developed a MATLAB and Simulink platform at the University of Warwick to model lithium-ion battery thermal behaviour and evaluate temperature-control strategies. The video shows the laboratory simulation setup, including the dSPACE SCALEXIO real-time system." data-zh="在华威大学使用 MATLAB 和 Simulink 开发仿真平台，对锂离子电池的热行为进行建模并评估温度控制策略。视频展示了实验室仿真平台及其 dSPACE SCALEXIO 实时系统。">Developed a MATLAB and Simulink platform at the University of Warwick to model lithium-ion battery thermal behaviour and evaluate temperature-control strategies. The video shows the laboratory simulation setup, including the dSPACE SCALEXIO real-time system.</p>
+    <span class="tag">Battery Thermal Modelling</span>
+    <span class="tag">MATLAB / Simulink</span>
+    <span class="tag">Real-time Simulation</span>
+    <video class="demo" style="aspect-ratio:auto;max-width:420px;max-height:65vh" aria-label="Battery Thermal Management Simulation Platform" controls muted loop playsinline preload="metadata" src="battery-thermal-management.mp4"></video>
+  </article>
+
+  <article class="card project" id="ev-wireless-charging">
+    <h3 data-en="Dynamic Wireless Charging for Electric Vehicles" data-zh="电动汽车动态无线充电">Dynamic Wireless Charging for Electric Vehicles</h3>
+    <p data-en="Co-developed an experimental platform for dynamic wireless charging. The research applied event-triggered H∞ position control to adjust the receiver coil as it moved along the transmitter track. The video shows the laboratory test rig used to study coil alignment during motion." data-zh="参与搭建电动汽车动态无线充电实验平台。研究采用事件触发 H∞ 位置控制，在接收线圈沿发射轨道移动时调整其位置。视频展示了用于研究运动过程中线圈对准问题的实验装置。">Co-developed an experimental platform for dynamic wireless charging. The research applied event-triggered H∞ position control to adjust the receiver coil as it moved along the transmitter track. The video shows the laboratory test rig used to study coil alignment during motion.</p>
+    <span class="tag">Wireless Power Transfer</span>
+    <span class="tag">Event-Triggered Control</span>
+    <span class="tag">H∞ Control</span>
+    <span class="tag">Experimental Validation</span>
+    <video class="demo" style="aspect-ratio:auto;max-width:420px;max-height:65vh" aria-label="Dynamic Wireless Charging for Electric Vehicles" controls muted loop playsinline preload="metadata" src="ev-wireless-charging.mp4"></video>
+    <a class="btn secondary" href="https://doi.org/10.1177/0142331217739084" data-en="Read the published paper" data-zh="阅读已发表论文">Read the published paper</a>
+  </article>
+
 </section><section id="contact" class="card"><h2  data-en="Work with me" data-zh="合作与联系">Work with me</h2><p  data-en="I welcome opportunities in applied AI and data science, research collaboration, and commissioned technical projects. Consulting areas include predictive modelling, explainable decision support, optimisation and proof-of-concept development." data-zh="欢迎应用AI与数据科学相关工作机会、科研合作以及技术项目委托。咨询方向包括预测建模、可解释决策支持、优化控制及概念验证与原型开发。">I welcome opportunities in applied AI and data science, research collaboration, and commissioned technical projects. Consulting areas include predictive modelling, explainable decision support, optimisation and proof-of-concept development.</p><a class="btn" href="mailto:weihuadeng0529@gmail.com" data-en="Email me" data-zh="邮件联系">Email me</a><a class="btn secondary" href="https://www.linkedin.com/in/weihua-deng/" data-en="Connect on LinkedIn" data-zh="LinkedIn 联系">Connect on LinkedIn</a></section><footer>© 2026 Weihua Deng · TECT</footer></div></main><script>let lang="en";function setLang(next){lang=next;document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-en]").forEach(el=>el.textContent=el.dataset[lang]);document.getElementById("language").textContent=lang==="en"?"中文 / English":"English / 中文";}document.getElementById("language").addEventListener("click",()=>setLang(lang==="en"?"zh":"en"));setLang("en");if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting&&!matchMedia("(prefers-reduced-motion: reduce)").matches)e.target.play().catch(()=>{});else if(!e.isIntersecting)e.target.pause()}),{threshold:.65});document.querySelectorAll("video.demo").forEach(v=>observer.observe(v));}</script></body></html>
